@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for Hotel'
+define service ZCIT_SD_HOTEL_119 {
+  expose ZCIT_C_HOTEL_119 as Booking;
+  expose ZCIT_C_ROOM_119  as Room;
+}
